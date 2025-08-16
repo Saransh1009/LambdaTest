@@ -7,13 +7,13 @@ from selenium.webdriver.common.by import By
 from Tests import xpaths
 
 
-@scenario('../Features/LambdaTest.feature', 'iPhone')
-def test_iphone():
+@scenario('../Features/LambdaTest.feature', 'Galaxy')
+def test_galaxy():
     pass
 
 
-@scenario('../Features/LambdaTest.feature', 'Galaxy')
-def test_galaxy():
+@scenario('../Features/LambdaTest.feature', 'iPhone')
+def test_iphone():
     pass
 
 
